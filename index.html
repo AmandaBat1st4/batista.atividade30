@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Document</title>
+</head>
+
+<body>
+      <!-- Considerando a manipulação de DOM conforme visto em aula, crie uma calculadora em HTML/Script.
+crie 2 inputs, um para o primeiro valor e um para o segundo valor.
+crie 5 botões, 1 para cada operação (mais, menos, vezes, dividir e resto da divisão).
+cada operação vai chamar uma operação, ou seja, cada botão precisa ter uma função atrelada a ele.
+*lembre-se, NÃO é possível dividir um valor por 0, utilize IF para validar as situações necessárias. -->
+
+      <label for="calculadora-input">
+           Calculadora:
+      </label>
+      <input type="number" name="pValor" id='primeiro-numero-input'>
+      <input type="number" name="sValor" id='segundo-numero-input'>
+      <button type="button" onclick ="SomarValores()"> + </button>
+      <button type="button" onclick="SubtrairValores ()"> - </button>
+      <button type="button" onclick="MultiplicarValores ()"> * </button>
+      <button type="button" onclick="DividirValores()"> / </button>
+      <button type="button" onclick="RestoValores ()"> % </button>
+ 
+
+      <script src="script.js"></script>
+</body>
+
+</html>
